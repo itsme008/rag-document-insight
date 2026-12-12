@@ -30,7 +30,7 @@ st.markdown("Upload a PDF and ask questions about it!")
 
 @st.cache_resource
 def load_model():
-    return ChatGroq(model="llama-3.1-8b-instant")
+    return ChatGroq(model="openai/gpt-oss-20b")
 
 model = load_model()
 
